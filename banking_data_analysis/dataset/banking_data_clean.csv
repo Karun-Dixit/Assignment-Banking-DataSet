@@ -1,0 +1,62 @@
+customer_id,age,gender,city,account_type,account_balance,loan_amount,loan_type,credit_score,account_open_year,transaction_count,monthly_income,employment_status,branch,account_status
+1053,28,Unknown,Lalitpur,Unknown,459565.55,241176.47,Personal,650,2014,105,104777.78,Self employed,Unknown,Dormant
+1009,28,Female,Unknown,Fixed,668313.16,500000.00,Education,578,2014,105,250000.00,Business,Unknown,Dormant
+1016,30,Unknown,Lalitpur,Current,428901.35,0.00,Auto,578,2018,105,15000.00,Unknown,Unknown,Active
+1015,34,Unknown,Pokhara,Savings,459565.55,250000.00,Education,520,2014,105,15000.00,Unknown,Unknown,Active
+1001,28,Male,Lalitpur,Current,300355.38,250000.00,Unknown,300,2018,56,30000.00,Unemployed,Unknown,Inactive
+1063,49,Unknown,Lalitpur,Current,459565.55,0.00,Education,650,2010,171,104777.78,Business,Kathmandu,Inactive
+1058,28,Female,Unknown,Fixed,478443.07,500000.00,Home Loan,578,2014,105,104777.78,Unemployed,Kathmandu,Dormant
+1081,34,Female,Kathmandu,Unknown,459565.55,250000.00,Home Loan,600,2018,105,15000.00,Employed,Kathmandu,Active
+1045,28,Male,Lalitpur,Fixed,673438.44,500000.00,Unknown,650,2018,105,250000.00,Self employed,Kathmandu,Dormant
+1010,28,Unknown,Kathmandu,Unknown,459565.55,250000.00,Home Loan,700,2005,105,104777.78,Business,Pokhara,Dormant
+1048,51,Unknown,Unknown,Fixed,459565.55,241176.47,Unknown,900,1995,105,104777.78,Unknown,Pokhara,Closed
+1031,28,Male,Lalitpur,Fixed,459565.55,50000.00,Education,520,1995,105,30000.00,Self employed,Pokhara,Dormant
+1023,28,Male,Kathmandu,Current,459565.55,50000.00,Personal,900,2025,105,60000.00,Self employed,Pokhara,Dormant
+1075,28,Unknown,Pokhara,Fixed,459565.55,50000.00,Auto,450,2005,105,250000.00,Unemployed,Pokhara,Dormant
+1033,28,Unknown,Kathmandu,Fixed,555095.05,0.00,Education,520,2010,105,250000.00,Unknown,Pokhara,Active
+1067,28,Female,Unknown,Fixed,69292.10,500000.00,Personal,450,1995,105,30000.00,Unknown,Pokhara,Active
+1034,28,Male,Pokhara,Unknown,81789.64,241176.47,Unknown,900,2014,73,250000.00,Unknown,Lalitpur,Inactive
+1017,34,Female,Unknown,Fixed,459565.55,250000.00,Unknown,600,2018,105,30000.00,Unknown,Lalitpur,Dormant
+1080,28,Male,Unknown,Fixed,459565.55,500000.00,Auto,450,2018,180,15000.00,Business,Lalitpur,Dormant
+1047,42,Male,Unknown,Fixed,493642.22,50000.00,Education,520,2005,105,104777.78,Retired,Biratnagar,Closed
+1026,28,Female,Lalitpur,Current,459565.55,100000.00,Auto,300,2014,150,60000.00,Unemployed,Biratnagar,Inactive
+1039,79,Female,Pokhara,Unknown,732998.41,0.00,Education,600,2025,191,100000.00,Self employed,Biratnagar,Active
+1057,28,Male,Unknown,Unknown,459565.55,0.00,Education,900,2010,105,104777.78,Retired,Kathmandu,Unknown
+1065,28,Unknown,Kathmandu,Fixed,459565.55,100000.00,Home Loan,650,2010,105,60000.00,Employed,Kathmandu,Unknown
+1052,28,Female,Pokhara,Fixed,459565.55,500000.00,Unknown,450,2020,105,15000.00,Retired,Pokhara,Unknown
+1130,28,Unknown,Kathmandu,Current,459565.55,50000.00,Auto,578,2014,105,104777.78,Unknown,Unknown,Active
+1141,34,Male,Pokhara,Unknown,459565.55,241176.47,Auto,450,2018,105,250000.00,Self employed,Unknown,Inactive
+1144,34,Male,Pokhara,Savings,459565.55,500000.00,Home Loan,600,2025,38,250000.00,Unknown,Unknown,Active
+1131,34,Male,Biratnagar,Savings,459565.55,241176.47,Education,600,1995,105,104777.78,Unemployed,Kathmandu,Inactive
+1135,28,Unknown,Lalitpur,Fixed,459565.55,241176.47,Home Loan,578,2005,105,250000.00,Retired,Kathmandu,Active
+1148,28,Unknown,Pokhara,Current,459565.55,241176.47,Personal,578,2025,105,30000.00,Unemployed,Kathmandu,Active
+1127,28,Male,Pokhara,Fixed,459565.55,241176.47,Personal,450,2014,105,104777.78,Unknown,Kathmandu,Active
+1101,70,Unknown,Unknown,Unknown,459565.55,241176.47,Education,900,2018,102,104777.78,Unknown,Kathmandu,Active
+1150,36,Unknown,Unknown,Fixed,500715.20,0.00,Personal,578,2005,105,15000.00,Unknown,Kathmandu,Active
+1104,28,Unknown,Kathmandu,Fixed,459565.55,0.00,Personal,300,2005,58,30000.00,Retired,Kathmandu,Inactive
+1129,28,Female,Unknown,Current,459565.55,241176.47,Personal,520,2020,136,104777.78,Self employed,Pokhara,Dormant
+1126,28,Male,Pokhara,Fixed,459565.55,100000.00,Personal,578,2020,105,60000.00,Unknown,Pokhara,Inactive
+1093,28,Male,Pokhara,Unknown,459565.55,500000.00,Home Loan,700,2020,105,250000.00,Unknown,Pokhara,Dormant
+1088,28,Male,Kathmandu,Current,702922.55,50000.00,Education,650,2020,157,100000.00,Retired,Pokhara,Dormant
+1152,34,Unknown,Lalitpur,Unknown,459565.55,241176.47,Home Loan,700,2025,1,100000.00,Business,Pokhara,Active
+1086,28,Unknown,Pokhara,Fixed,459565.55,241176.47,Education,578,2025,175,100000.00,Self employed,Lalitpur,Closed
+1142,34,Female,Lalitpur,Fixed,459565.55,50000.00,Auto,520,2010,105,15000.00,Unknown,Lalitpur,Inactive
+1090,28,Male,Kathmandu,Unknown,459565.55,250000.00,Unknown,300,2020,105,250000.00,Unknown,Lalitpur,Closed
+1119,28,Female,Biratnagar,Unknown,459565.55,50000.00,Education,650,1995,70,100000.00,Retired,Biratnagar,Active
+1149,28,Male,Kathmandu,Unknown,459565.55,250000.00,Education,520,2025,105,104777.78,Retired,Unknown,Unknown
+1137,28,Female,Pokhara,Unknown,459565.55,250000.00,Personal,578,2018,35,104777.78,Self employed,Biratnagar,Unknown
+1095,28,Unknown,Kathmandu,Current,459565.55,241176.47,Education,450,2005,105,250000.00,Retired,Biratnagar,Unknown
+1136,88,Female,Pokhara,Fixed,459565.55,241176.47,Personal,700,2020,200,60000.00,Student,Biratnagar,Unknown
+1199,41,Unknown,Unknown,Unknown,459565.55,100000.00,Home Loan,520,2025,105,250000.00,Unknown,Kathmandu,Closed
+1173,34,Male,Unknown,Fixed,459565.55,250000.00,Unknown,700,2025,105,15000.00,Student,Kathmandu,Dormant
+1140,28,Female,Lalitpur,Unknown,459565.55,241176.47,Unknown,578,2018,105,104777.78,Self employed,Pokhara,Closed
+1191,34,Male,Kathmandu,Unknown,459565.55,500000.00,Education,300,2014,105,104777.78,Student,Pokhara,Active
+1124,28,Male,Biratnagar,Current,477763.69,50000.00,Unknown,578,2025,105,30000.00,Business,Pokhara,Closed
+1194,28,Male,Kathmandu,Fixed,602402.61,241176.47,Unknown,520,2010,105,30000.00,Unknown,Lalitpur,Inactive
+1092,53,Female,Lalitpur,Unknown,459565.55,0.00,Unknown,520,2014,105,100000.00,Unemployed,Lalitpur,Active
+1113,28,Unknown,Lalitpur,Fixed,459565.55,241176.47,Unknown,300,2010,86,100000.00,Business,Biratnagar,Active
+1164,28,Unknown,Lalitpur,Unknown,459565.55,50000.00,Unknown,520,2014,105,30000.00,Self employed,Biratnagar,Dormant
+1177,28,Unknown,Unknown,Unknown,459565.55,0.00,Education,900,2025,105,15000.00,Unknown,Unknown,Active
+1184,34,Female,Unknown,Fixed,459565.55,0.00,Home Loan,700,2014,17,250000.00,Business,Unknown,Active
+1171,79,Female,Kathmandu,Fixed,127410.31,50000.00,Education,578,2005,105,30000.00,Business,Unknown,Dormant
+1189,28,Unknown,Lalitpur,Unknown,459565.55,500000.00,Home Loan,578,2014,105,30000.00,Unknown,Pokhara,Unknown

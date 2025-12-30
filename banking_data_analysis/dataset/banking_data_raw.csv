@@ -1,0 +1,201 @@
+Customer_ID,Age,Gender,City,Account_Type,Account_Balance,Loan_Amount,Loan_Type,Credit_Score,Account_Open_Year,Transaction_Count,Monthly_Income,Employment_Status,Branch,Account_Status
+,-5,Female,lalitpur,Current,,,Edu,520,2005,-6,60000,,Pok,Inactive
+1001,,Male,Lalitpur,Current,300355.38,250000,,300,2018,56,30000,Unemployed,,Inactive
+,70, ,Kathmandu,Current,303517.66,,Auto,600,,173,250000,,,closed
+,,male,,Savings,,500000,Education,300,2020,,,Retired,KTM,Active
+,,Unknown,ktm,Fixed,486213.99,,Personal,450,,,100000,,LTP,Dormant
+,,,,Fixed,,50000,,,,86,15000,Employed,KTM,Inactive
+,0,Unknown,Lalitpur,saving,,0,Home,700,2025,150,250000,Business,,Dormant
+,-5,Unknown,Kathmandu,,,500000,home loan,300,2018,-4,,,,active
+,-5, ,Biratnagar,Current,,100000,Auto,300,,,15000,Self employed,Kath,
+1009,,Female,,FD,668313.16,500000,Education,,,,250000,Business,,Dormant
+1010,-5,,ktm,,,250000,Home,700,2005,,,Business,PKR,dormant
+,,Female,lalitpur,,,,,900,2020,,,Business,BRG,
+,,male,Kathmandu,Current,75979.04,500000,,520,2005,139,250000,,BRG,dormant
+,,M,Pokhara,current,,,Home,,,85,,Employed,BRG,Dormant
+,30, ,,saving,,,home loan,700,,67,60000,Self employed,Kath,closed
+1015,0,Unknown,Pokhara,Savings,,250000,Education,520,,,15000,,,Active
+1016,30, ,Lalitpur,Current,428901.35,0,Auto,,2018,,15000,,,Active
+1017,0,F,,Fixed,,250000,,600,2018,,30000,,LTP,dormant
+,,,ktm,,,,Personal,300,,,15000,,BRG,Active
+,,Male,Pokhra,saving,,500000,,520,2018,,60000,Business,KTM,dormant
+,80,male,Biratnagar,FD,,0,Edu,,,,100000,Employed,LTP,Dormant
+,,FEMALE,ktm,,,,Home,900,2020,87,,Unemployed,LTP,
+,-5,FEMALE,lalitpur,Fixed,,50000,Edu,700,,,15000,,Kath,
+1023,-5,Male,Kathmandu,Current,,50000,Personal,900,2025,,60000,Self employed,Pok,Dormant
+,,F,Pokhra,current,675921.54,-50000,,,,159,60000,Employed,,
+,,Female,lalitpur,current,,250000,Personal,,,,,,BRG,closed
+1026,,F,Lalitpur,Current,,100000,Auto,300,,150,60000,Unemployed,BRG,Inactive
+,,M,Kathmandu,Current,227756.84,100000,Auto,520,2005,167,30000,,BRG,
+,-5, ,lalitpur,,,250000,Home,300,,94,60000,Employed,Pok,
+,,Female,Lalitpur,,,50000,Personal,300,2005,,15000,Employed,,Active
+,0,Unknown,,Current,233463.91,0,Edu,520,1995,64,250000,Unemployed,KTM,
+1031,-5,male,lalitpur,FD,,50000,Edu,520,1995,,30000,Self employed,Pok,Dormant
+,, ,lalitpur,FD,,500000,Edu,900,2018,36,60000,,KTM,
+1033,,,ktm,FD,555095.05,0,Edu,520,2010,,250000,,Pok,active
+1034,-5,male,Pokhara,,81789.64,-50000,,900,,73,250000,,LTP,Inactive
+,,,Lalitpur,Savings,722832.13,0,Personal,700,2010,,15000,Retired,PKR,dormant
+,-5, ,,current,,250000,Edu,300,2010,,15000,Retired,,active
+,,,Biratnagar,Current,,100000,Education,700,2010,92,,Student,,dormant
+,0,FEMALE,Pokhara,saving,,250000,Auto,,2020,98,100000,Business,Pok,dormant
+1039,79,F,Pokhara,,732998.41,0,Education,600,2025,191,100000,Self employed,BRG,Active
+,,M,Biratnagar,,,50000,Personal,600,2020,,60000,Student,,Dormant
+,0,,ktm,Fixed,233366.99,50000,Personal,,2025,112,,Retired,LTP,
+,0,M,,,,500000,Auto,300,2020,,250000,Unemployed,BRG,closed
+,0, ,Lalitpur,Savings,,50000,Home,,1995,,,Employed,LTP,Dormant
+,,,,,,50000,,520,,20,,Unemployed,LTP,
+1045,,Male,lalitpur,Fixed,673438.44,500000,,650,2018,,250000,Self employed,Kath,dormant
+,,,lalitpur,saving,502884.35,100000,,450,2020,,,Unemployed,,Active
+1047,42,Male,,FD,493642.22,50000,Edu,520,2005,,,Retired,BRG,closed
+1048,51,,,FD,,-50000,,900,1995,,,,Pok,closed
+,-5,male,,saving,195927.86,100000,,450,2010,,60000,,BRG,Active
+,,Male,ktm,current,,,Education,,2018,69,60000,,LTP,dormant
+,0,Female,Kathmandu,Fixed,,-50000,Edu,520,2010,,30000,,Kath,Active
+1052,-5,F,Pokhara,Fixed,,500000,,450,2020,,15000,Retired,PKR,
+1053,,Unknown,Lalitpur,,,,Personal,650,,,,Self employed,,Dormant
+,,,Kathmandu,FD,157182.39,,Education,700,2005,,15000,Business,Pok,active
+,,male,,current,,50000,Edu,520,2020,1,250000,Unemployed,Pok,
+,,M,,Current,319118.37,0,home loan,450,,175,15000,Retired,KTM,
+1057,,male,,,,0,Edu,900,2010,,,Retired,KTM,
+1058,,Female,,FD,478443.07,500000,Home,,,,,Unemployed,Kath,dormant
+,-5,Unknown,,Fixed,,500000,home loan,,2005,,,Employed,Kath,
+,-5,Female,lalitpur,Current,288366.61,-50000,,900,1995,,,Employed,Kath,dormant
+,,Unknown,,Current,,250000,Edu,300,1995,20,15000,Self employed,LTP,
+,0,,lalitpur,saving,519035.1,50000,Personal,450,,,60000,Student,BRG,Active
+1063,49,Unknown,lalitpur,Current,,0,Edu,650,2010,171,,Business,Kath,Inactive
+,-5,Female,Biratnagar,,,500000,Edu,,1995,79,30000,Student,LTP,dormant
+1065,, ,ktm,FD,,100000,home loan,650,2010,,60000,Employed,KTM,
+,0,male,lalitpur,Fixed,,,,,1995,,60000,Retired,,dormant
+1067,,FEMALE,,Fixed,69292.1,500000,Personal,450,1995,,30000,,PKR,active
+,23, ,Lalitpur,Fixed,,0,home loan,,1995,,100000,Self employed,,closed
+,,Female,lalitpur,,,100000,Auto,700,2005,,,Student,,Inactive
+,-5,FEMALE,,FD,,100000,Auto,450,2010,,15000,Employed,,Dormant
+,, ,Lalitpur,,,250000,Edu,700,2020,,,,LTP,Inactive
+,-5,FEMALE,,current,,,,650,2020,118,,Retired,BRG,active
+,,,Pokhara,Fixed,721051.48,,Home,900,2018,,,Business,PKR,dormant
+,-5,Unknown,Biratnagar,saving,390428.53,100000,Home,,2020,,100000,,LTP,Active
+1075,-5,,Pokhra,Fixed,,50000,Auto,450,2005,,250000,Unemployed,PKR,Dormant
+,,M,Pokhra,Savings,,100000,Edu,,,29,250000,Business,KTM,
+,60,,Kathmandu,FD,,0,Auto,450,2025,,,Self employed,,closed
+,,FEMALE,Biratnagar,FD,,500000,,,2005,,60000,Self employed,,Inactive
+,, ,Pokhra,FD,,,,900,,,60000,Employed,KTM,dormant
+1080,,Male,,Fixed,,500000,Auto,450,2018,180,15000,Business,LTP,Dormant
+1081,0,Female,Kathmandu,,,250000,home loan,600,2018,,15000,Employed,Kath,active
+,80,M,Biratnagar,Current,,50000,home loan,,2010,178,,Business,LTP,
+,0,Male,,Savings,,0,Auto,450,2018,,100000,Self employed,,
+,, ,Biratnagar,FD,250152.21,0,,520,2025,,15000,Unemployed,LTP,
+,74,M,lalitpur,,,,Edu,650,2020,118,,,KTM,Dormant
+1086,, ,Pokhara,Fixed,,,Edu,,2025,175,100000,Self employed,LTP,closed
+,0,,lalitpur,Savings,,-50000,Personal,600,2018,,,Retired,,dormant
+1088,-5,male,ktm,current,702922.55,50000,Education,650,2020,157,100000,Retired,PKR,Dormant
+,41,FEMALE,,Savings,,,Education,700,2020,174,100000,Business,Kath,Inactive
+1090,-5,Male,ktm,,,250000,,300,2020,,250000,,LTP,closed
+,,F,Kathmandu,,,250000,Education,,,147,60000,,PKR,dormant
+1092,53,F,lalitpur,,,0,,520,,,100000,Unemployed,LTP,Active
+1093,,male,Pokhara,,,500000,home loan,700,2020,,250000,,Pok,Dormant
+,,,ktm,,,50000,Edu,520,2025,,100000,Retired,,active
+1095,-5,,ktm,current,,,Education,450,2005,,250000,Retired,BRG,
+,86,,Kathmandu,Savings,,,Personal,450,,,250000,,LTP,Inactive
+,,male,Lalitpur,FD,584750.32,500000,Edu,,2018,102,250000,,,Active
+,26, ,,Fixed,175395.51,,Auto,300,2010,,,Retired,LTP,
+,,FEMALE,Lalitpur,current,,,,520,2025,-8,15000,,,dormant
+,-5,Male,Lalitpur,current,619970.78,500000,,700,,,100000,,KTM,dormant
+1101,70,Unknown,,,,,Education,900,2018,102,,,Kath,active
+,0,Male,,,649304.04,100000,Edu,520,1995,3,60000,,KTM,Dormant
+,83,M,Pokhra,,5194.11,,home loan,900,1995,133,,Student,PKR,Inactive
+1104,,,Kathmandu,FD,,0,Personal,300,2005,58,30000,Retired,KTM,Inactive
+,-5,male,Pokhra,,281297.92,50000,home loan,,2025,,60000,Self employed,LTP,
+,,M,Biratnagar,,,100000,Auto,700,2005,,15000,Unemployed,Kath,active
+,,FEMALE,Biratnagar,Current,361480.73,,home loan,450,,160,15000,Business,Pok,
+,0,FEMALE,,Current,,50000,,650,1995,,100000,,LTP,active
+,-5,Male,Biratnagar,Fixed,,50000,home loan,900,,-4,,,,closed
+,,,lalitpur,saving,,100000,,450,2025,25,250000,Business,Kath,
+,-5,Male,Kathmandu,saving,,,Auto,,2005,,,,LTP,Inactive
+,,,,Current,,,Home,,2025,35,,Student,KTM,
+1113,, ,Lalitpur,FD,,,,300,2010,86,100000,Business,BRG,active
+,-5,Female,,Current,334355.62,0,Auto,,,,100000,Retired,PKR,Active
+,-5, ,,,538136.58,50000,,450,2020,29,250000,Student,,Active
+,0,Male,Pokhara,saving,496770.16,,Education,450,,51,30000,Employed,KTM,Active
+,,F,Lalitpur,Current,,0,,650,2020,96,250000,,Kath,Active
+,,F,Lalitpur,,,,Personal,,1995,42,250000,,BRG,Dormant
+1119,-5,Female,Biratnagar,,,50000,Education,650,1995,70,100000,Retired,BRG,Active
+,52,FEMALE,Biratnagar,Current,,100000,home loan,520,2010,,250000,Self employed,Pok,dormant
+,0,Unknown,,Fixed,,50000,Auto,,2005,,60000,,LTP,
+,,Male,Pokhra,,763455.47,0,Home,700,2025,,,Self employed,,
+,,FEMALE,Pokhra,current,,-50000,Auto,450,2018,,250000,Unemployed,,active
+1124,,Male,Biratnagar,current,477763.69,50000,,,2025,,30000,Business,Pok,closed
+,18,male,Kathmandu,Fixed,,-50000,Home,520,,,,,,active
+1126,,Male,Pokhra,FD,,100000,Personal,,2020,,60000,,PKR,Inactive
+1127,-5,Male,Pokhara,FD,,,Personal,450,,,,,Kath,Active
+,-5,Female,,Current,,100000,Home,700,2005,56,15000,Student,,closed
+1129,,Female,,Current,,,Personal,520,2020,136,,Self employed,Pok,dormant
+1130,,,ktm,current,,50000,Auto,,,,,,,Active
+1131,0,male,Biratnagar,saving,,,Education,600,1995,,,Unemployed,KTM,Inactive
+,,Unknown,,Fixed,,,Education,700,,15,30000,Student,,active
+,,,Lalitpur,current,219474.11,,home loan,,,35,30000,Employed,,Active
+,-5,Unknown,Pokhara,FD,,,,300,1995,132,15000,,,dormant
+1135,,,lalitpur,Fixed,,-50000,Home,,2005,,250000,Retired,Kath,active
+1136,88,Female,Pokhara,Fixed,,,Personal,700,2020,200,60000,Student,BRG,
+1137,,F,Pokhra,,,250000,Personal,,2018,35,,Self employed,BRG,
+,0, ,lalitpur,FD,,250000,Auto,300,2018,50,,,,Inactive
+,80,FEMALE,Pokhara,saving,716790.81,50000,Home,520,2020,43,,Unemployed,Pok,active
+1140,-5,FEMALE,Lalitpur,,,,,,2018,,,Self employed,Pok,closed
+1141,0,M,Pokhara,,,,Auto,450,2018,,250000,Self employed,,Inactive
+1142,0,F,lalitpur,Fixed,,50000,Auto,520,2010,,15000,,LTP,Inactive
+,-5,FEMALE,Kathmandu,saving,,,Edu,600,2025,,15000,Employed,LTP,Active
+1144,0,male,Pokhara,Savings,,500000,Home,600,2025,38,250000,,,Active
+,,Male,Kathmandu,Current,,500000,Auto,650,2020,19,,Student,,Dormant
+,-5, ,Pokhara,current,,-50000,Education,,2025,143,,Self employed,KTM,Dormant
+,,F,Biratnagar,Savings,441000.19,,,700,,118,,Self employed,LTP,dormant
+1148,,,Pokhra,Current,,,Personal,,2025,,30000,Unemployed,KTM,active
+1149,,M,Kathmandu,,,250000,Education,520,2025,,,Retired,,
+1150,36, ,,Fixed,500715.2,0,Personal,,2005,,15000,,KTM,active
+,-5,Female,Kathmandu,Savings,,500000,home loan,900,2010,,100000,Business,,
+1152,0, ,Lalitpur,,,-50000,home loan,700,2025,1,100000,Business,Pok,active
+,,FEMALE,Pokhara,Current,634726.9,,Edu,650,2005,,60000,,PKR,active
+,,Unknown,Lalitpur,FD,,,Education,300,,,60000,Business,Kath,
+,78,Male,Biratnagar,current,563849.8,,,300,,182,250000,Retired,,
+,, ,,current,,250000,Auto,300,,,100000,,KTM,
+,0, ,,current,,0,,300,2005,,,Business,Kath,Active
+,-5,F,ktm,,563756.36,500000,Auto,,2018,98,100000,Retired,PKR,active
+,33,F,,current,259905.61,0,Education,600,2025,104,250000,Business,,dormant
+,,FEMALE,Pokhra,Savings,341372.36,50000,Personal,520,2005,122,250000,Employed,LTP,
+,-5,Female,Biratnagar,Savings,,500000,,300,,,,,Kath,Inactive
+,45,male,Biratnagar,current,21145.6,,,450,,27,100000,Employed,PKR,closed
+,22,M,ktm,Current,,500000,,,2020,,15000,Business,LTP,active
+1164,,,Lalitpur,,,50000,,520,,,30000,Self employed,BRG,dormant
+,0,Male,Biratnagar,saving,62987.06,,,650,,152,100000,Retired,,
+,-5, ,Pokhara,,,-50000,Auto,300,2005,97,60000,,LTP,active
+,-5,Unknown,Pokhra,current,,250000,,300,2020,170,60000,,,dormant
+,,male,ktm,FD,,50000,Auto,900,2010,,250000,Student,Pok,Inactive
+,0,FEMALE,lalitpur,Savings,503220.12,250000,Education,,,90,100000,Employed,PKR,Active
+,0,,,Fixed,,500000,Edu,,2010,,60000,Retired,,dormant
+1171,79,Female,ktm,FD,127410.31,50000,Education,,2005,,30000,Business,,Dormant
+,,M,Pokhara,Savings,766349.3,500000,Personal,450,2025,-3,,Business,PKR,
+1173,0,Male,,FD,,250000,,700,2025,,15000,Student,Kath,dormant
+,-5,Female,ktm,saving,636402.07,,Edu,,,,30000,,PKR,active
+,51,Male,Kathmandu,FD,,500000,Personal,650,2010,,60000,Self employed,KTM,Inactive
+,82,,Pokhra,Fixed,,,,520,2025,,,,Pok,dormant
+1177,, ,,,,0,Edu,900,2025,,15000,,,Active
+,, ,lalitpur,FD,610732.01,50000,,900,,,60000,Self employed,Pok,Dormant
+,,,Kathmandu,FD,271941.8,,Auto,520,2025,124,100000,,KTM,
+,0,M,Lalitpur,Current,,0,Home,520,,106,,Unemployed,Pok,
+,,Male,lalitpur,Current,126775.86,,Auto,,2005,198,60000,Unemployed,Pok,Dormant
+,,Unknown,Pokhra,current,,,,700,2020,,60000,Self employed,BRG,dormant
+,0,,Lalitpur,current,483556.65,100000,,900,1995,73,60000,Self employed,,
+1184,0,FEMALE,,Fixed,,0,Home,700,,17,250000,Business,,Active
+,-5,F,Lalitpur,Fixed,,50000,Home,,2020,,30000,Unemployed,Kath,
+,,F,ktm,saving,426667.65,50000,Education,650,,,,Retired,BRG,
+,0, ,Lalitpur,current,,0,,600,,60,,Retired,KTM,Inactive
+,0,Male,Pokhra,,,100000,,450,2018,58,,,LTP,Inactive
+1189,,,lalitpur,,,500000,Home,,,,30000,,Pok,
+,,Female,Pokhra,Savings,774914.72,,Education,700,,,15000,Retired,LTP,Active
+1191,0,M,ktm,,,500000,Edu,300,,,,Student,PKR,Active
+,0,Male,Lalitpur,Fixed,254333.8,50000,Edu,,2018,166,,,PKR,dormant
+,,,,current,,50000,home loan,600,2025,,15000,,Kath,
+1194,,M,ktm,FD,602402.61,-50000,,520,2010,,30000,,LTP,Inactive
+,-5,Male,,,,,Edu,,2010,,,,LTP,Inactive
+,,,ktm,FD,,-50000,home loan,650,2025,,250000,Retired,BRG,closed
+,,male,Pokhara,Fixed,,0,Education,300,2020,,60000,Employed,,dormant
+,,male,Biratnagar,Current,,100000,Home,650,2020,,,,PKR,
+1199,41,Unknown,,,,100000,Home,520,2025,,250000,,KTM,closed
